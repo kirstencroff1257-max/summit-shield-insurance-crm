@@ -108,11 +108,12 @@ The executive dashboard successfully reflected updated policy information follow
 
 ## Project Documentation
 
-- Business Requirements Document (BRD)
-- Technical Configuration Document
-- User Acceptance Testing (UAT)
-- Professional Portfolio Case Study
-
+| Document | Description |
+|---|---|
+| [Professional Portfolio Case Study](Summit_Shield_Portfolio_Case_Study.docx) | Project overview, Salesforce screenshots, and demonstrated results |
+| [Business Requirements Document (BRD)](Summit_Shield_Business_Requirements.docx) | Business objectives, functional requirements, and acceptance criteria |
+| [Technical Configuration Document](Summit_Shield_Technical_Configuration.docx) | Salesforce architecture, security, automation, and configuration |
+| [User Acceptance Testing (UAT)](Summit_Shield_User_Acceptance_Testing.docx) | 22 test scenarios, testing outcomes, and defect documentation |
 ## Skills Demonstrated
 
 ### Salesforce Administration
